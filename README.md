@@ -5,7 +5,7 @@ Experience in **Machine Learning (ML)**, **Natural Language Processing (NLP)**, 
 ---
 
 ## 🌟 **Professional Highlights**
-- **Software Engineer** - [Metlife](https://www.metlifecareers.com/en_US/ml/in#), Hyderabad *(Jul 2025 - Present)*  
+- **Software Engineer** - [Metlife](https://www.metlifecareers.com/en_US/ml/in#), Hyderabad *(Jul 2025 - Nov 2026)*  
 - **AI Engineer** - [Mercedes-Benz Research And Development India](https://www.mbrdi.co.in/#/), Bengaluru *(Aug 2019 - Jun 2025)*  
 
 ---
